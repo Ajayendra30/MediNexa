@@ -30,3 +30,9 @@ npm run server    # Backend API (Express)
 npm test          # Run Node test suite (99 tests)
 npm run build     # Production build
 ```
+
+## Demo Access
+
+- **Patient Login:** Enter mobile `9527272727` and verification code `123456`
+- **Staff Portals:** `/admin-login` and `/lab-login` (role-isolated OTP authentication)
+
